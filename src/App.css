@@ -1,0 +1,92 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+}
+
+div {
+  max-width: 600px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, select {
+  padding: 8px;
+  font-size: 14px;
+}
+
+button {
+  padding: 8px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1e40af;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #eef2ff;
+  padding: 8px;
+  margin-top: 8px;
+  border-radius: 4px;
+}
+
+li button {
+  background-color: #dc2626;
+}
+
+li button:hover {
+  background-color: #991b1b;
+}
+/* ===== Status Badges ===== */
+
+.status {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.status.Collected {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.status.Stored {
+  background-color: #e0e7ff;
+  color: #3730a3;
+}
+
+.status.InProcess {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.status.Discarded {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
